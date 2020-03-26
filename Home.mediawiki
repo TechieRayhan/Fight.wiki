@@ -1,4 +1,4 @@
-Welcome to the vendetta wiki!
+Welcome to our engine wiki!
 
 Here we will write the documentation for the game engine.
 
