@@ -1,0 +1,5 @@
+Welcome to the vendetta wiki!
+
+Here we will write the documentation for the game engine.
+
+Check our [[Changelog]] then start by reading [[GameView]]
